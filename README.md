@@ -56,6 +56,10 @@ The dataset contains supply chain shipment information covering areas such as:
 
 The dataset contains both categorical and numerical variables, allowing analysis using univariate, bivariate, and multivariate techniques.
 
+### Dataset Source
+
+The SCMS Delivery History dataset is a publicly available supply chain dataset used for educational and analytical purposes. The dataset is included in this repository for reproducibility of the analysis.
+
 ---
 
 ## Tools & Technologies
